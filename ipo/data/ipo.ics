@@ -1086,52 +1086,6 @@ URL:https://richroro.github.io/ipo/#i=2355
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:feed-sub-2360@richroro.github.io
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261216
-SUMMARY:[청약] 태석광학 (신한투자증권)
-DESCRIPTION:청약 12/14~12/15 10:00~16:00\n주간사 신한투자증권\, 
- 대신증권\n희망 공모가 17\,500원~20\,200원\n자세히: https://r
- ichroro.github.io/ipo/#i=2360
-URL:https://richroro.github.io/ipo/#i=2360
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;RELATED=START:PT9H30M
-DESCRIPTION:[청약] 태석광학 (신한투자증권) · 청약 시작 30
- 분 전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-end-2360@richroro.github.io
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[청약 마감 16시] 태석광학
-DESCRIPTION:오늘 16시 청약 마감 — 증권사별 청약 건수를 
- 보고 고르세요\n주간사 신한투자증권\, 대신증권\n자세
- 히: https://richroro.github.io/ipo/#i=2360
-URL:https://richroro.github.io/ipo/#i=2360
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;RELATED=START:PT13H
-DESCRIPTION:[청약 마감 16시] 태석광학 · 마감 3시간 전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-refund-2360@richroro.github.io
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:[환불] 태석광학
-DESCRIPTION:증거금 환불 · 배정 결과 확인\n자세히: https://ri
- chroro.github.io/ipo/#i=2360
-URL:https://richroro.github.io/ipo/#i=2360
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-sub-2362@richroro.github.io
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -1271,49 +1225,49 @@ URL:https://richroro.github.io/ipo/#i=2363
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:feed-sub-2364@richroro.github.io
+UID:feed-sub-2360@richroro.github.io
 DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261219
-SUMMARY:[청약] 범한메카텍 (NH투자증권)
-DESCRIPTION:청약 12/17~12/18 10:00~16:00\n주간사 NH투자증권\, 유
- 진투자증권\, BNK투자증권\n희망 공모가 22\,800원~28\,000원\
- n자세히: https://richroro.github.io/ipo/#i=2364
-URL:https://richroro.github.io/ipo/#i=2364
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270120
+SUMMARY:[청약] 태석광학 (신한투자증권)
+DESCRIPTION:청약 1/18~1/19 10:00~16:00\n주간사 신한투자증권\, 
+ 대신증권\n희망 공모가 17\,500원~20\,200원\n자세히: https://r
+ ichroro.github.io/ipo/#i=2360
+URL:https://richroro.github.io/ipo/#i=2360
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER;RELATED=START:PT9H30M
-DESCRIPTION:[청약] 범한메카텍 (NH투자증권) · 청약 시작 30
+DESCRIPTION:[청약] 태석광학 (신한투자증권) · 청약 시작 30
  분 전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:feed-end-2364@richroro.github.io
+UID:feed-end-2360@richroro.github.io
 DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[청약 마감 16시] 범한메카텍
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[청약 마감 16시] 태석광학
 DESCRIPTION:오늘 16시 청약 마감 — 증권사별 청약 건수를 
- 보고 고르세요\n주간사 NH투자증권\, 유진투자증권\, BNK
- 투자증권\n자세히: https://richroro.github.io/ipo/#i=2364
-URL:https://richroro.github.io/ipo/#i=2364
+ 보고 고르세요\n주간사 신한투자증권\, 대신증권\n자세
+ 히: https://richroro.github.io/ipo/#i=2360
+URL:https://richroro.github.io/ipo/#i=2360
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER;RELATED=START:PT13H
-DESCRIPTION:[청약 마감 16시] 범한메카텍 · 마감 3시간 전
+DESCRIPTION:[청약 마감 16시] 태석광학 · 마감 3시간 전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:feed-refund-2364@richroro.github.io
+UID:feed-refund-2360@richroro.github.io
 DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[환불] 범한메카텍
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[환불] 태석광학
 DESCRIPTION:증거금 환불 · 배정 결과 확인\n자세히: https://ri
- chroro.github.io/ipo/#i=2364
-URL:https://richroro.github.io/ipo/#i=2364
+ chroro.github.io/ipo/#i=2360
+URL:https://richroro.github.io/ipo/#i=2360
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1360,6 +1314,52 @@ SUMMARY:[환불] 씨아이에스케미칼
 DESCRIPTION:증거금 환불 · 배정 결과 확인\n자세히: https://ri
  chroro.github.io/ipo/#i=2348
 URL:https://richroro.github.io/ipo/#i=2348
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-sub-2364@richroro.github.io
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:[청약] 범한메카텍 (NH투자증권)
+DESCRIPTION:청약 1/25~1/26 10:00~16:00\n주간사 NH투자증권\, 유진
+ 투자증권\, BNK투자증권\n희망 공모가 22\,800원~28\,000원\n
+ 자세히: https://richroro.github.io/ipo/#i=2364
+URL:https://richroro.github.io/ipo/#i=2364
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H30M
+DESCRIPTION:[청약] 범한메카텍 (NH투자증권) · 청약 시작 30
+ 분 전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-end-2364@richroro.github.io
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[청약 마감 16시] 범한메카텍
+DESCRIPTION:오늘 16시 청약 마감 — 증권사별 청약 건수를 
+ 보고 고르세요\n주간사 NH투자증권\, 유진투자증권\, BNK
+ 투자증권\n자세히: https://richroro.github.io/ipo/#i=2364
+URL:https://richroro.github.io/ipo/#i=2364
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT13H
+DESCRIPTION:[청약 마감 16시] 범한메카텍 · 마감 3시간 전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-refund-2364@richroro.github.io
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:[환불] 범한메카텍
+DESCRIPTION:증거금 환불 · 배정 결과 확인\n자세히: https://ri
+ chroro.github.io/ipo/#i=2364
+URL:https://richroro.github.io/ipo/#i=2364
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
