@@ -962,8 +962,8 @@ DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261215
 SUMMARY:[청약] 데스틴파워 (한국투자증권)
 DESCRIPTION:청약 12/11~12/14 10:00~16:00\n주간사 한국투자증권\n
- 희망 공모가 8\,000원~11\,000원\n자세히: https://richroro.github.
- io/ipo/#i=2356
+ 확정 공모가 6\,000원\n기관경쟁률 217:1\n확약 1.85%\n자세히
+ : https://richroro.github.io/ipo/#i=2356
 URL:https://richroro.github.io/ipo/#i=2356
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1000,6 +1000,23 @@ DESCRIPTION:증거금 환불 · 배정 결과 확인\n자세히: https://ri
  chroro.github.io/ipo/#i=2356
 URL:https://richroro.github.io/ipo/#i=2356
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-list-2356@richroro.github.io
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[상장] 데스틴파워
+DESCRIPTION:09:00 시초가 결정 · 공모가 6\,000원\n매도 전략을
+  미리 정해 두세요\n자세히: https://richroro.github.io/ipo/#i=235
+ 6
+URL:https://richroro.github.io/ipo/#i=2356
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT8H20M
+DESCRIPTION:[상장] 데스틴파워 · 장 시작 40분 전
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feed-sub-2341@richroro.github.io
